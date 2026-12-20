@@ -1,0 +1,7 @@
+import sys
+
+Num = int(input("Enter the number: "))
+
+print("Data type",(type(Num)))
+print("Memory Address",(id(Num)))
+print("Size in Byte",(sys.getsizeof(Num)))
