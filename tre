@@ -1,0 +1,12 @@
+def main():
+    No = int(input("Enter the number: "))
+    Ans = 1
+
+    for i in range(1,No + 1):
+        Ans = Ans * i 
+    
+    print("Factorial  is ",Ans)
+
+
+if __name__ == "__main__":
+    main()
