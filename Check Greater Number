@@ -1,0 +1,23 @@
+def ChkGreater(No1,No2):
+
+    Ans = 0
+    if(No1 > No2):
+        Ans = No1
+    else:
+        Ans = No2
+
+    return Ans
+
+def main():
+    Result = 0
+    No1 = int(input("Enter first number: "))
+    No2 = int(input("Enter Second number: "))
+
+    Result = (ChkGreater(No1, No2))
+    print(Result)
+
+    print("Greater number is",Result)
+    return Result
+
+if __name__ == "__main__":
+    main()
