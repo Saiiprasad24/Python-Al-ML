@@ -1,0 +1,11 @@
+def main():
+    Var = int(input("Enter the number: "))
+    
+    if(Var % 3 == 0 and Var % 5 == 0 ):
+        print("It is divisible by 3,5")
+    else:
+        print("It is not divisible by 3,5")
+
+        return main
+if __name__ == "__main":
+    main()
