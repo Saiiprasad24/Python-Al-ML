@@ -1,0 +1,12 @@
+def main():
+    No = int(input("Enter the number: "))
+    Ans = 0
+
+    for i in range(1,No + 1):
+        Ans = Ans + i 
+    
+    print("Multiple is ",Ans)
+
+
+if __name__ == "__main__":
+    main()
