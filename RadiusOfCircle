@@ -1,0 +1,12 @@
+def CircleArea(Radius):
+    Area = 3.14 * Radius * Radius
+    return Area
+
+def main():
+    No = float(input("Enter radius of circle: "))
+
+    Ans = CircleArea(No)
+    print("Area of circle is:", Ans)
+
+if __name__ == "__main__":
+    main()
