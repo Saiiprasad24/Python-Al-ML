@@ -1,0 +1,21 @@
+def CheckVowel(Ch):
+    Vowels = "AEIOUaeiou"
+
+    if Ch in Vowels:
+        return True
+    else:
+        return False
+
+def main():
+    Char = input("Enter the Character: ")
+
+    Ans = CheckVowel(Char)
+
+    if Ans == True:
+        print("It is a vowel:", Char)
+    else:
+        print("It is a consonant:", Char)
+
+
+if __name__ == "__main__":
+    main()
