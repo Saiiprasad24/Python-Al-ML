@@ -1,0 +1,16 @@
+def DisplayBinary(No):
+    Binary = ""
+
+    while No > 0:
+        Sum = No % 2
+        Binary = str(Sum) + Binary
+        No = No // 2
+
+    print("Binary equivalent is:", Binary)
+
+def main():
+    Num = int(input("Enter the number: "))
+    DisplayBinary(Num)
+
+if __name__ == "__main__":
+    main()
