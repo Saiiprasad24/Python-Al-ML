@@ -1,0 +1,22 @@
+def Grades(No):
+    Result = ""
+    if No >= 75:
+        Result = "Distinction"
+    elif No >= 60:
+        Result = "First class"
+    elif No >= 50:
+        Result = "Second class"
+    else:
+        Result = "Fail"
+
+    return Result
+
+def main():
+    Sum = int(input("Enter the Marks: "))
+
+    Ans = Grades(Sum)
+    print("Grades is", Ans)
+
+if __name__ == "__main__":
+    main()
+
