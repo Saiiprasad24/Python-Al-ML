@@ -1,0 +1,17 @@
+Minimum = lambda Num1,Num2:Num1 < Num2
+
+def main():
+    No1 = int(input("Enter first number: "))
+    No2 = int(input("Enter second number: "))
+
+    Ans = Minimum(No1,No2)
+    print("Minimum number is",Ans)
+
+    if(Ans == True): 
+        print("Minimum number is first")
+    else:
+        print("Minimum number is Second")
+    return 
+
+if __name__ == "__main__":
+    main()
