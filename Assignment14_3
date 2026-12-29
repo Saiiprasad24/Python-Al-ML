@@ -1,0 +1,16 @@
+Maximum = lambda Num1,Num2 : Num1 > Num2
+
+def main():
+    No1 = int(input("Enter first number: "))
+    No2 = int(input("Enter second number: "))
+
+    Ans = Maximum(No1,No2)
+    
+    if(Ans == True):
+        print("Number One is Maximum")
+    else:
+        print("Number Two is Maximun")
+    return Ans
+
+if __name__ == "__main__":
+    main()
