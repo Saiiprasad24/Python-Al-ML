@@ -1,0 +1,10 @@
+Square = lambda No : No * No
+
+def main():
+    No1 = int(input("Enter your number: "))
+    Ans = Square(No1)
+    print("Square of the number is: ",Ans)
+
+
+if __name__ == "__main__":
+    main()
