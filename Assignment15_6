@@ -1,0 +1,13 @@
+from functools import reduce
+
+Minimum = lambda A,B:min(A,B)
+
+def main():
+    Data = [1,22,45,75,3,57,89]
+    print("input list is ",Data)
+
+    RData = reduce(Minimum,Data)
+    print("Minimum Data in list is ",RData)
+    
+if __name__ == "__main__":
+    main()
