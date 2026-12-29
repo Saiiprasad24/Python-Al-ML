@@ -1,0 +1,15 @@
+from functools import reduce
+
+Maximum = lambda A,B:max(A,B)
+
+def main():
+    Data = [1,22,45,75,3,57,89]
+    print("input list is ",Data)
+
+    RData = reduce(Maximum,Data)
+    print("Maximum Data in list is ",RData)
+
+
+
+if __name__ == "__main__":
+    main()
