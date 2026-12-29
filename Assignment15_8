@@ -1,0 +1,12 @@
+Divisible = lambda No: (No % 3 == 0 and No % 5 == 0)
+
+def main():
+    Data = [15,30,45,60,30,50,28,105]
+    print("Input list is",Data)
+
+    FData = list(filter(Divisible,Data))
+    print("Divisible by 3 and 5 ",FData)
+
+
+if __name__ == "__main__":
+    main()
